@@ -1,11 +1,11 @@
 {
-  "name": "AGENT MESH — by FINURA AI",
-  "short_name": "AGENT MESH",
-  "description": "Build, run, and exchange AI agents on AGENT MESH — a product of FINURA AI.",
+  "name": "FINURA AI — Agent Mesh AI",
+  "short_name": "Agent Mesh AI",
+  "description": "FINURA AI's multi-agent mesh and pre-governed orchestration layer (Product #2 alongside TARQ).",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#FAF7F2",
-  "theme_color": "#B75419",
+  "background_color": "#fffdfb",
+  "theme_color": "#b65318",
   "icons": [
     {
       "src": "/icon-192.png",
@@ -20,7 +20,7 @@
       "purpose": "any"
     },
     {
-      "src": "/favicon.svg",
+      "src": "/logo-mark.svg",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any"
