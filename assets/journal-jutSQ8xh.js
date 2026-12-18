@@ -1,0 +1,1 @@
+import{i as e}from"./jsx-runtime-B-hcVAMW.js";var t=e({appendRun:()=>i,loadRuns:()=>r}),n=`mesh-runs-v1`;function r(){try{let e=localStorage.getItem(n);if(e)return JSON.parse(e)}catch{}return[]}function i(e){try{let t=[e,...r().filter(t=>t.id!==e.id)].slice(0,80);localStorage.setItem(n,JSON.stringify(t))}catch{}}export{t as n,r,i as t};
